@@ -8,7 +8,7 @@
 7. The system will simulate battles between the opposing sides
 8. The system will decide a winner based on each sides morality score and number of resources 
 
-# Decided patterns 
+# Decided Design Patterns 
 1. Prototype- Specify the kinds of militaryUnit objects to create using a prototypical instance, and create new objects by cloning this prototype. Make copies of existing Military unit objects 
 Prototype: MilitaryUnit
 concretePrototype: Team (Infantry,Tank), Squad
@@ -73,7 +73,7 @@ ConcreteHandler: InfantryDamage
 
 
 # Visual paradigm project
-can be found [here](https://drive.google.com/file/d/157gHAqmQo1Fjgd_CTNIZUk66O-8lX1ld/view?usp=share_link).
+-can be found [here](https://drive.google.com/file/d/157gHAqmQo1Fjgd_CTNIZUk66O-8lX1ld/view?usp=share_link).
 
 
 **link to pdf of vpp
